@@ -40,7 +40,7 @@ $deadlines['portfolio-early-decision-1'] = 'November 17';
 $deadlines['portfolio-early-decision-2'] = 'January 5';
 
 $deadlines['finaid-early-decision-1'] = 'November 15';
-$deadlines['finaid-early-decision-2'] = 'January 1';
+$deadlines['finaid-early-decision-2'] = 'January 18';
 $deadlines['finaid-regular-decision'] = 'February 1';
 $deadlines['finaid-fall-transfer'] = 'March 15';
 $deadlines['finaid-spring-transfer'] = 'November 1';
